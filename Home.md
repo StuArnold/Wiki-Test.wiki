@@ -1,3 +1,3 @@
 Welcome to the Wiki-Test wiki!
 
-To start click [Wixel Check](here)
+To start click [here](Wixel Check)
