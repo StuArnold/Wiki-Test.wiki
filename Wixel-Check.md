@@ -16,5 +16,5 @@ I have a Red LED on, Yellow LED flickers and the Green LED blinks. Wixel app is 
 
 No LED
 
-Yellow LED continuously blinks
+[Yellow LED continuously blinks](Wixel not reading)
 
