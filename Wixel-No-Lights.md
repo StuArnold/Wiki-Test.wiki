@@ -1,5 +1,4 @@
-#Wixel not reading
-
+#Wixel no LED lit
 
 
 ## Current behaviour
