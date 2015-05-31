@@ -14,7 +14,7 @@ My Wixel is OK
 
 I have a Red LED on, Yellow LED flickers and the Green LED blinks. Wixel app is not loaded.
 
-No LED
+[No LED](Wixel No Lights)
 
 [Yellow LED continuously blinks](Wixel not reading)
 
